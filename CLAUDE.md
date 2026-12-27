@@ -5790,6 +5790,12 @@ fork-triggered workflows, so fork PRs will not receive automated AI review. Push
 branches directly to `origin`; new contributors should first open an issue
 requesting repository access.
 
+### Read GitHub state before reporting it
+
+Never answer a question about an issue, PR, review, or CI run from memory or from notes taken earlier in the session. Read the current state first — with `gh`, or the GitHub MCP tools where `gh` is unavailable — even if you checked it minutes ago. Issues get closed, PRs get merged, reviews land and CI turns red between turns, and a session that runs for hours or days will report stale state confidently. Re-read the specific items being asked about, not just the ones you happen to have open.
+
+
+
 ### Use worktrees
 
 Use worktrees for parallel feature work. The **primary checkout** (wherever you cloned the repo) must always stay on `main`. Feature branches go in worktrees only.
